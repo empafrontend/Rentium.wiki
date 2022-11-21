@@ -22,3 +22,8 @@ Built with `React` and `Typescript`.
 
 ### Figma (Graphic Profile / Sketches)
 https://www.figma.com/file/IDmhFfO3T9Vki7NCI0wWLn/Untitled?node-id=0%3A1&t=7E7Crt70M7tJhNly-1
+
+<br>
+
+### Group contract
+[Contract](https://docs.google.com/document/d/1v4kklpqmsk65YwVfG1jR2wStUG_5aohBbzmpI8Q4P90/edit)
