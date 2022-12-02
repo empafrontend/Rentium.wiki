@@ -46,7 +46,7 @@ https://www.figma.com/file/IDmhFfO3T9Vki7NCI0wWLn/Untitled?node-id=0%3A1&t=7E7Cr
 
 ### Kravspecifikiation 
 
-- [ ] Det ska gå att skapa ett konto, logga in och logga ut
+- [x] Det ska gå att skapa ett konto, logga in och logga ut
 
 - [ ] Den som inte är inloggad ska kunna se befintliga annonser men inte lägga upp 
 
@@ -64,7 +64,7 @@ förfrågningar (godkänna eller neka)
 
 beskrivning och pris (kan även vara gratis) 
 
-- [ ] Det ska finnas ett kategorisystem för annonserna 
+- [x] Det ska finnas ett kategorisystem för annonserna 
 
 - [x] Sidan ska vara fullt responsiv, men med tyngdpunkten på mobil användning 
 
