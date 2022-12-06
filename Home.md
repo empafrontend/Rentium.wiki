@@ -50,13 +50,13 @@ https://www.figma.com/file/IDmhFfO3T9Vki7NCI0wWLn/Untitled?node-id=0%3A1&t=7E7Cr
 
 - [ ] Den som inte är inloggad ska kunna se befintliga annonser men inte lägga upp annonser eller skicka förfrågan om att hyra
 
-- [ ] Det ska gå att klicka på en användare för att se alla användarens annonser 
+- [x] Det ska gå att klicka på en användare för att se alla användarens annonser 
 
 - [ ] En inloggad användare ska kunna gå in på en annons och skicka förfrågan om att hyra 
 
-- [ ] En inloggad användare ska kunna lägga upp egna annonser och svara på förfrågningar (godkänna eller neka) 
+- [x] En inloggad användare ska kunna lägga upp egna annonser och svara på förfrågningar (godkänna eller neka) 
 
-- [ ] Annonser som läggs upp ska ha en bild (med länk eller genom filuppladdning), titel, beskrivning och pris (kan även vara gratis) 
+- [x] Annonser som läggs upp ska ha en bild (med länk eller genom filuppladdning), titel, beskrivning och pris (kan även vara gratis) 
 
 - [x] Det ska finnas ett kategorisystem för annonserna 
 
