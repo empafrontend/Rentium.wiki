@@ -48,11 +48,11 @@ https://www.figma.com/file/IDmhFfO3T9Vki7NCI0wWLn/Untitled?node-id=0%3A1&t=7E7Cr
 
 - [x] Det ska gå att skapa ett konto, logga in och logga ut
 
-- [ ] Den som inte är inloggad ska kunna se befintliga annonser men inte lägga upp annonser eller skicka förfrågan om att hyra
+- [x] Den som inte är inloggad ska kunna se befintliga annonser men inte lägga upp annonser eller skicka förfrågan om att hyra
 
 - [x] Det ska gå att klicka på en användare för att se alla användarens annonser 
 
-- [ ] En inloggad användare ska kunna gå in på en annons och skicka förfrågan om att hyra 
+- [x] En inloggad användare ska kunna gå in på en annons och skicka förfrågan om att hyra 
 
 - [x] En inloggad användare ska kunna lägga upp egna annonser och svara på förfrågningar (godkänna eller neka) 
 
